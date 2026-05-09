@@ -1,0 +1,14 @@
+{
+  "name": "driver-behavioral-scoring",
+  "version": "0.1.0",
+  "description": "ML system for predicting driver behavioral scores using telematics data",
+  "keywords": [
+    "machine-learning",
+    "telematics",
+    "driver-behavior",
+    "ai",
+    "prediction"
+  ],
+  "authors": ["Your Name"],
+  "python": ">=3.8"
+}
